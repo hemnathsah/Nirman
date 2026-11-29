@@ -1,5 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target" : { "namespace": "android_app", "package_name": "com.hemnathsah.nirman",
-               "sha256_cert_fingerprints": ["E6:86:05:1A:5E:31:AD:A2:49:A0:4A:C4:5B:7A:AA:44:DD:71:CD:6A:84:F5:E2:6F:E2:5E:49:A3:72:63:E3:FC"] }
-}]
