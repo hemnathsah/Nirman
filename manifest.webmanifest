@@ -2,7 +2,7 @@
  "id": "nirman-house-ledger",
  "name": "Nirman: House Build Ledger",
  "short_name": "Nirman",
- "description": "Track house construction expenses, payments, contractors, labour, loans and progress.",
+ "description": "Every rupee. Every brick. Track house construction expenses, payments, contractors, labour, loans and progress.",
  "lang": "en-IN",
  "dir": "ltr",
  "start_url": "./?source=pwa",
